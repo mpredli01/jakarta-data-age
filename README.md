@@ -88,7 +88,6 @@ public interface BeerRepository {
     Optional<Beer> findById(int id);
 
     @Delete
-    @Path("{id}")
     void delete(int id);
 
     @Find
