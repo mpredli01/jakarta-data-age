@@ -35,7 +35,27 @@ public class Beer {
     @Column
     private double abv;
 
-   public Beer() {
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setBrewer(String brewer) {
+        this.brewer = brewer;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public void setAbv(double abv) {
+        this.abv = abv;
+    }
+
+    public Beer() {
         id = 0;
         name = "{ beer name }";
         brewer = "{ brewer name }";
